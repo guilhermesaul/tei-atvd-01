@@ -8,3 +8,5 @@ terceira edição feature/login
 primeira edição feature/cadastro
 primeira edição feature/cadastro
 segunda edição feature/cadastro
+segunda edição feature/cadastro
+terceira edição feature/cadastro
